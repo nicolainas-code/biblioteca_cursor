@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion de libros</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Biblioteca - gestion de libros</h1>
+    </header>
+    <main>
+        <section class="form-section">
+            <h2> ALTA / MODIFICACION DE LIBRPS</h2>
+            <form id="libro-form">
+                <input type="hidden" id="libro-id"/>
+                <section class="form-section">
+                    <h2>Alta / Modificación de libro</h2>
+                    <form id="libro-form">
+                      <input type="hidden" id="libro-id" />
+                      <div class="campo">
+                        <label for="titulo">Título</label>
+                        <input type="text" id="titulo" required />
+                      </div>
+                      <div class="campo">
+                        <label for="autor">Autor</label>
+                        <input type="text" id="autor" required />
+                      </div>
+                      <div class="campo">
+                        <label for="anio">Año</label>
+                        <input type="number" id="anio" required />
+                      </div>
+                      <div class="campo">
+                        <label for="genero">Género</label>
+                        <input type="text" id="genero" />
+                      </div>
+                      <div class="campo checkbox">
+                        <label for="disponible">Disponible</label>
+                        <input type="checkbox" id="disponible" checked />
+                      </div>
+                      <div class="acciones-form">
+                        <button type="submit">GUARDAR</button>
+                        <button type=" button" id="btn-cancelar">CANCELAR</button>
+                      </div>
+                    </form>  
+        </section>
+        <section class="lista-section">
+            <h2>Listado de libros</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Título</th>
+                  <th>Autor</th>
+                  <th>Año</th>
+                  <th>Género</th>
+                  <th>Disponible</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="tabla-libros-body">
+                <!-- Acá se va a rellenar por JS -->
+              </tbody>
+            </table>
+          </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
